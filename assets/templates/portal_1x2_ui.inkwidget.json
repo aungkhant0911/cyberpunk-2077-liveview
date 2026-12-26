@@ -1,0 +1,596 @@
+{
+  "Header": {
+    "WolvenKitVersion": "10.0.0-nightly.2026-12-21",
+    "WKitJsonVersion": "0.0.9",
+    "GameVersion": 2500,
+    "ExportedDateTime": "2026-12-25T23:10:14.7736843Z",
+    "DataType": "CR2W",
+    "ArchiveFileName": "I:\\CyberPortal\\mods\\LiveView\\assets\\templates\\portal_1x2_ui.inkwidget"
+  },
+  "Data": {
+    "Version": 195,
+    "BuildVersion": 0,
+    "RootChunk": {
+      "$type": "inkWidgetLibraryResource",
+      "animationLibraryResRef": {
+        "DepotPath": {
+          "$type": "ResourcePath",
+          "$storage": "uint64",
+          "$value": "0"
+        },
+        "Flags": "Soft"
+      },
+      "cookingPlatform": "PLATFORM_PC",
+      "externalDependenciesForInternalItems": [
+        {
+          "DepotPath": {
+            "$type": "ResourcePath",
+            "$storage": "string",
+            "$value": "base\\gameplay\\gui\\world\\portals\\portal_textures_1x2.inkatlas"
+          },
+          "Flags": "Soft"
+        }
+      ],
+      "externalLibraries": [],
+      "libraryItems": [
+        {
+          "$type": "inkWidgetLibraryItem",
+          "name": {
+            "$type": "CName",
+            "$storage": "string",
+            "$value": "Root"
+          },
+          "package": {
+            "Flags": 0,
+            "Type": "WolvenKit.RED4.Archive.Buffer.CR2WWrapper, WolvenKit.RED4, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null",
+            "Data": {
+              "File": {
+                "Version": 195,
+                "BuildVersion": 0,
+                "RootChunk": {
+                  "$type": "inkWidgetLibraryItemInstance",
+                  "gameController": null,
+                  "rootResolution": "UltraHD_3840_2160",
+                  "rootWidget": {
+                    "HandleId": "0",
+                    "Data": {
+                      "$type": "inkCanvasWidget",
+                      "affectsLayoutWhenHidden": 0,
+                      "backendData": null,
+                      "canSupportFocus": 0,
+                      "childMargin": {
+                        "$type": "inkMargin",
+                        "bottom": 0,
+                        "left": 0,
+                        "right": 0,
+                        "top": 0
+                      },
+                      "childOrder": "Backward",
+                      "children": {
+                        "HandleId": "1",
+                        "Data": {
+                          "$type": "inkMultiChildren",
+                          "children": [
+                            {
+                              "HandleId": "2",
+                              "Data": {
+                                "$type": "inkImageWidget",
+                                "affectsLayoutWhenHidden": 0,
+                                "backendData": null,
+                                "canSupportFocus": 0,
+                                "contentHAlign": "Fill",
+                                "contentVAlign": "Fill",
+                                "effects": [],
+                                "externalDynamicTexture": {
+                                  "$type": "CName",
+                                  "$storage": "string",
+                                  "$value": "None"
+                                },
+                                "fitToContent": 1,
+                                "horizontalTileCrop": 0,
+                                "isInteractive": 0,
+                                "layout": {
+                                  "$type": "inkWidgetLayout",
+                                  "anchor": "Fill",
+                                  "anchorPoint": {
+                                    "$type": "Vector2",
+                                    "X": 0.5,
+                                    "Y": 0.5
+                                  },
+                                  "HAlign": "Center",
+                                  "margin": {
+                                    "$type": "inkMargin",
+                                    "bottom": 0,
+                                    "left": 0,
+                                    "right": 0,
+                                    "top": 0
+                                  },
+                                  "padding": {
+                                    "$type": "inkMargin",
+                                    "bottom": 0,
+                                    "left": 0,
+                                    "right": 0,
+                                    "top": 0
+                                  },
+                                  "sizeCoefficient": 1,
+                                  "sizeRule": "Fixed",
+                                  "VAlign": "Center"
+                                },
+                                "logicController": null,
+                                "mirrorType": "NoMirror",
+                                "name": {
+                                  "$type": "CName",
+                                  "$storage": "string",
+                                  "$value": "stream"
+                                },
+                                "nineSliceScale": {
+                                  "$type": "inkMargin",
+                                  "bottom": 0,
+                                  "left": 0,
+                                  "right": 0,
+                                  "top": 0
+                                },
+                                "opacity": 1,
+                                "parentWidget": {
+                                  "HandleRefId": "0"
+                                },
+                                "propertyManager": null,
+                                "renderTransform": {
+                                  "$type": "inkUITransform",
+                                  "rotation": 0,
+                                  "scale": {
+                                    "$type": "Vector2",
+                                    "X": 1,
+                                    "Y": 1
+                                  },
+                                  "shear": {
+                                    "$type": "Vector2",
+                                    "X": 0,
+                                    "Y": 0
+                                  },
+                                  "translation": {
+                                    "$type": "Vector2",
+                                    "X": 0,
+                                    "Y": 0
+                                  }
+                                },
+                                "renderTransformPivot": {
+                                  "$type": "Vector2",
+                                  "X": 0.5,
+                                  "Y": 0.5
+                                },
+                                "secondaryControllers": [],
+                                "size": {
+                                  "$type": "Vector2",
+                                  "X": 32,
+                                  "Y": 32
+                                },
+                                "state": {
+                                  "$type": "CName",
+                                  "$storage": "string",
+                                  "$value": "Default"
+                                },
+                                "style": null,
+                                "textureAtlas": {
+                                  "DepotPath": {
+                                    "$type": "ResourcePath",
+                                    "$storage": "string",
+                                    "$value": "base\\gameplay\\gui\\world\\portals\\portal_textures_1x2.inkatlas"
+                                  },
+                                  "Flags": "Soft"
+                                },
+                                "texturePart": {
+                                  "$type": "CName",
+                                  "$storage": "string",
+                                  "$value": "stream"
+                                },
+                                "tileHAlign": "Fill",
+                                "tileType": "NoTile",
+                                "tileVAlign": "Fill",
+                                "tintColor": {
+                                  "$type": "HDRColor",
+                                  "Alpha": 1,
+                                  "Blue": 1,
+                                  "Green": 1,
+                                  "Red": 1
+                                },
+                                "useExternalDynamicTexture": 0,
+                                "useNineSliceScale": 0,
+                                "userData": [],
+                                "verticalTileCrop": 0,
+                                "visible": 1
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      "effects": [],
+                      "fitToContent": 0,
+                      "isInteractive": 0,
+                      "layout": {
+                        "$type": "inkWidgetLayout",
+                        "anchor": "TopLeft",
+                        "anchorPoint": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 0
+                        },
+                        "HAlign": "Fill",
+                        "margin": {
+                          "$type": "inkMargin",
+                          "bottom": 0,
+                          "left": 0,
+                          "right": 0,
+                          "top": 0
+                        },
+                        "padding": {
+                          "$type": "inkMargin",
+                          "bottom": 0,
+                          "left": 0,
+                          "right": 0,
+                          "top": 0
+                        },
+                        "sizeCoefficient": 1,
+                        "sizeRule": "Fixed",
+                        "VAlign": "Fill"
+                      },
+                      "logicController": null,
+                      "name": {
+                        "$type": "CName",
+                        "$storage": "string",
+                        "$value": "Root"
+                      },
+                      "opacity": 1,
+                      "parentWidget": null,
+                      "propertyManager": null,
+                      "proxyWidget": null,
+                      "renderTransform": {
+                        "$type": "inkUITransform",
+                        "rotation": 0,
+                        "scale": {
+                          "$type": "Vector2",
+                          "X": 1,
+                          "Y": 1
+                        },
+                        "shear": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 0
+                        },
+                        "translation": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 0
+                        }
+                      },
+                      "renderTransformPivot": {
+                        "$type": "Vector2",
+                        "X": 0.5,
+                        "Y": 0.5
+                      },
+                      "secondaryControllers": [],
+                      "size": {
+                        "$type": "Vector2",
+                        "X": 3840,
+                        "Y": 1920
+                      },
+                      "state": {
+                        "$type": "CName",
+                        "$storage": "string",
+                        "$value": "Default"
+                      },
+                      "style": null,
+                      "tintColor": {
+                        "$type": "HDRColor",
+                        "Alpha": 1,
+                        "Blue": 1,
+                        "Green": 1,
+                        "Red": 1
+                      },
+                      "userData": [],
+                      "visible": 1
+                    }
+                  }
+                },
+                "EmbeddedFiles": []
+              }
+            }
+          },
+          "packageData": {
+            "BufferId": "0",
+            "Flags": 7471104,
+            "Type": "WolvenKit.RED4.Archive.Buffer.RedPackage, WolvenKit.RED4, Version=10.0.0.0, Culture=neutral, PublicKeyToken=null",
+            "Data": {
+              "Version": 4,
+              "Sections": 7,
+              "CruidIndex": 0,
+              "CruidDict": {},
+              "Chunks": [
+                {
+                  "$type": "inkWidgetLibraryItemInstance",
+                  "gameController": null,
+                  "rootResolution": "UltraHD_3840_2160",
+                  "rootWidget": {
+                    "HandleId": "3",
+                    "Data": {
+                      "$type": "inkCanvasWidget",
+                      "affectsLayoutWhenHidden": 0,
+                      "backendData": {
+                        "HandleId": "4",
+                        "Data": {
+                          "$type": "inkWidgetBackendData",
+                          "boundLibraryItemName": {
+                            "$type": "CName",
+                            "$storage": "string",
+                            "$value": "None"
+                          },
+                          "isHiddenInEditor": 0,
+                          "isLocked": 0,
+                          "owner": {
+                            "HandleRefId": "3"
+                          }
+                        }
+                      },
+                      "canSupportFocus": 0,
+                      "childMargin": {
+                        "$type": "inkMargin",
+                        "bottom": 0,
+                        "left": 0,
+                        "right": 0,
+                        "top": 0
+                      },
+                      "childOrder": "Backward",
+                      "children": {
+                        "HandleId": "5",
+                        "Data": {
+                          "$type": "inkMultiChildren",
+                          "children": [
+                            {
+                              "HandleId": "6",
+                              "Data": {
+                                "$type": "inkImageWidget",
+                                "affectsLayoutWhenHidden": 0,
+                                "backendData": {
+                                  "HandleId": "7",
+                                  "Data": {
+                                    "$type": "inkWidgetBackendData",
+                                    "boundLibraryItemName": {
+                                      "$type": "CName",
+                                      "$storage": "string",
+                                      "$value": "None"
+                                    },
+                                    "isHiddenInEditor": 0,
+                                    "isLocked": 0,
+                                    "owner": {
+                                      "HandleRefId": "6"
+                                    }
+                                  }
+                                },
+                                "canSupportFocus": 0,
+                                "contentHAlign": "Fill",
+                                "contentVAlign": "Fill",
+                                "effects": [],
+                                "externalDynamicTexture": {
+                                  "$type": "CName",
+                                  "$storage": "string",
+                                  "$value": "None"
+                                },
+                                "fitToContent": 1,
+                                "horizontalTileCrop": 0,
+                                "isInteractive": 0,
+                                "layout": {
+                                  "$type": "inkWidgetLayout",
+                                  "anchor": "Fill",
+                                  "anchorPoint": {
+                                    "$type": "Vector2",
+                                    "X": 0.5,
+                                    "Y": 0.5
+                                  },
+                                  "HAlign": "Center",
+                                  "margin": {
+                                    "$type": "inkMargin",
+                                    "bottom": 0,
+                                    "left": 0,
+                                    "right": 0,
+                                    "top": 0
+                                  },
+                                  "padding": {
+                                    "$type": "inkMargin",
+                                    "bottom": 0,
+                                    "left": 0,
+                                    "right": 0,
+                                    "top": 0
+                                  },
+                                  "sizeCoefficient": 1,
+                                  "sizeRule": "Fixed",
+                                  "VAlign": "Center"
+                                },
+                                "logicController": null,
+                                "mirrorType": "NoMirror",
+                                "name": {
+                                  "$type": "CName",
+                                  "$storage": "string",
+                                  "$value": "stream"
+                                },
+                                "nineSliceScale": {
+                                  "$type": "inkMargin",
+                                  "bottom": 0,
+                                  "left": 0,
+                                  "right": 0,
+                                  "top": 0
+                                },
+                                "opacity": 1,
+                                "parentWidget": {
+                                  "HandleRefId": "3"
+                                },
+                                "propertyManager": null,
+                                "renderTransform": {
+                                  "$type": "inkUITransform",
+                                  "rotation": 0,
+                                  "scale": {
+                                    "$type": "Vector2",
+                                    "X": 1,
+                                    "Y": 1
+                                  },
+                                  "shear": {
+                                    "$type": "Vector2",
+                                    "X": 0,
+                                    "Y": 0
+                                  },
+                                  "translation": {
+                                    "$type": "Vector2",
+                                    "X": 0,
+                                    "Y": 0
+                                  }
+                                },
+                                "renderTransformPivot": {
+                                  "$type": "Vector2",
+                                  "X": 0.5,
+                                  "Y": 0.5
+                                },
+                                "secondaryControllers": [],
+                                "size": {
+                                  "$type": "Vector2",
+                                  "X": 32,
+                                  "Y": 32
+                                },
+                                "state": {
+                                  "$type": "CName",
+                                  "$storage": "string",
+                                  "$value": "Default"
+                                },
+                                "style": null,
+                                "textureAtlas": {
+                                  "DepotPath": {
+                                    "$type": "ResourcePath",
+                                    "$storage": "string",
+                                    "$value": "base\\gameplay\\gui\\world\\portals\\portal_textures_1x2.inkatlas"
+                                  },
+                                  "Flags": "Default"
+                                },
+                                "texturePart": {
+                                  "$type": "CName",
+                                  "$storage": "string",
+                                  "$value": "stream"
+                                },
+                                "tileHAlign": "Fill",
+                                "tileType": "NoTile",
+                                "tileVAlign": "Fill",
+                                "tintColor": {
+                                  "$type": "HDRColor",
+                                  "Alpha": 1,
+                                  "Blue": 1,
+                                  "Green": 1,
+                                  "Red": 1
+                                },
+                                "useExternalDynamicTexture": 0,
+                                "useNineSliceScale": 0,
+                                "userData": [],
+                                "verticalTileCrop": 0,
+                                "visible": 1
+                              }
+                            }
+                          ]
+                        }
+                      },
+                      "effects": [],
+                      "fitToContent": 0,
+                      "isInteractive": 0,
+                      "layout": {
+                        "$type": "inkWidgetLayout",
+                        "anchor": "TopLeft",
+                        "anchorPoint": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 0
+                        },
+                        "HAlign": "Fill",
+                        "margin": {
+                          "$type": "inkMargin",
+                          "bottom": 0,
+                          "left": 0,
+                          "right": 0,
+                          "top": 0
+                        },
+                        "padding": {
+                          "$type": "inkMargin",
+                          "bottom": 0,
+                          "left": 0,
+                          "right": 0,
+                          "top": 0
+                        },
+                        "sizeCoefficient": 1,
+                        "sizeRule": "Fixed",
+                        "VAlign": "Fill"
+                      },
+                      "logicController": null,
+                      "name": {
+                        "$type": "CName",
+                        "$storage": "string",
+                        "$value": "Root"
+                      },
+                      "opacity": 1,
+                      "parentWidget": null,
+                      "propertyManager": null,
+                      "proxyWidget": null,
+                      "renderTransform": {
+                        "$type": "inkUITransform",
+                        "rotation": 0,
+                        "scale": {
+                          "$type": "Vector2",
+                          "X": 1,
+                          "Y": 1
+                        },
+                        "shear": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 0
+                        },
+                        "translation": {
+                          "$type": "Vector2",
+                          "X": 0,
+                          "Y": 0
+                        }
+                      },
+                      "renderTransformPivot": {
+                        "$type": "Vector2",
+                        "X": 0.5,
+                        "Y": 0.5
+                      },
+                      "secondaryControllers": [],
+                      "size": {
+                        "$type": "Vector2",
+                        "X": 3840,
+                        "Y": 1920
+                      },
+                      "state": {
+                        "$type": "CName",
+                        "$storage": "string",
+                        "$value": "Default"
+                      },
+                      "style": null,
+                      "tintColor": {
+                        "$type": "HDRColor",
+                        "Alpha": 1,
+                        "Blue": 1,
+                        "Green": 1,
+                        "Red": 1
+                      },
+                      "userData": [],
+                      "visible": 1
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "rootDefinitionIndex": 0,
+      "rootResolution": "UltraHD_3840_2160",
+      "sequences": [],
+      "version": "Default"
+    },
+    "EmbeddedFiles": []
+  }
+}
